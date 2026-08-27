@@ -1,0 +1,30 @@
+MAI_THUC_LOAN_FULL — DEPLOY READY
+
+Root:
+- package.json
+- server.js
+- validate-project.js
+- vercel.json
+- .env.example
+- .gitignore
+- README.md
+- SOURCE_POLICY.md
+- ANALYTICS_INTEGRATION_v5.8.5.md
+- VALIDATION_REPORT.md
+
+Frontend:
+- public/index.html
+- public/styles.css
+- public/app.js
+- public/config.js
+- public/data/mai-thuc-loan.json
+- public/vendor/html2pdf.bundle.min.js
+- public/vendor/html2pdf.bundle.min.js.LICENSE.txt
+
+Assets:
+- public/assets/mai-thuc-loan.glb
+- public/assets/mai-thuc-loan-vi.mp3
+- public/assets/mai-thuc-loan-en.mp3
+
+Analytics:
+Browser -> same-domain /analytics-event -> Manager /api/events -> Supabase

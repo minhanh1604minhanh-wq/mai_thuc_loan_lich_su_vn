@@ -1,0 +1,760 @@
+{
+  "id": "mai-thuc-loan",
+  "name": "Mai Thúc Loan – Mai Hắc Đế",
+  "nameEn": "Mai Thuc Loan (Mai Hac De)",
+  "period": "Bắc thuộc lần thứ ba • đầu thế kỷ VIII • khởi nghĩa chống nhà Đường",
+  "periodEn": "Third Chinese domination • early 8th century • uprising against Tang rule",
+  "years": "Không rõ – 722",
+  "yearsEn": "Unknown – 722",
+  "reign": "713–722 theo một hướng nghiên cứu hiện đại; chính sử cũ thường ghi sự kiện tập trung ở năm 722",
+  "reignEn": "713–722 in one modern scholarly reconstruction; older chronicles commonly concentrate the event under 722",
+  "dynasty": "Chính quyền tự chủ do Mai Hắc Đế lãnh đạo",
+  "dynastyEn": "Autonomous polity led by Mai Hac De",
+  "capital": "Vạn An theo nghiên cứu hiện đại dựa trên tư liệu trong nước; chi tiết tổ chức chính quyền còn thiếu chứng cứ",
+  "capitalEn": "Van An in modern scholarship drawing on Vietnamese materials; details of government remain poorly documented",
+  "metadataEvidence": {
+    "name": {
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "historical_name"
+    },
+    "period": {
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "evidenceType": "historical_context"
+    },
+    "years": {
+      "sourceIds": [
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "birth_unknown_death_722"
+    },
+    "reign": {
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "chronology_with_dispute"
+    },
+    "dynasty": {
+      "sourceIds": [
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "historical_interpretation"
+    },
+    "capital": {
+      "sourceIds": [
+        "S4"
+      ],
+      "evidenceType": "modern_reconstruction_with_limit"
+    },
+    "model": {
+      "sourceIds": [],
+      "evidenceType": "user_supplied_asset_optimized_for_deploy"
+    },
+    "narration": {
+      "sourceIds": [],
+      "evidenceType": "user_supplied_asset"
+    }
+  },
+  "model": "./assets/mai-thuc-loan.glb",
+  "narration": {
+    "vi": "./assets/mai-thuc-loan-vi.mp3",
+    "en": "./assets/mai-thuc-loan-en.mp3"
+  },
+  "intro": {
+    "vi": "Khám phá Mai Thúc Loan – Mai Hắc Đế qua hồ sơ sử liệu, tranh luận niên đại 713/722, quy mô cuộc khởi nghĩa ở Hoan Châu, quá trình xưng đế và cuộc phản công của nhà Đường.",
+    "en": "Explore Mai Thuc Loan (Mai Hac De) through source-grounded profiles, the 713/722 chronology debate, the Hoan Chau uprising, his imperial proclamation and the Tang counteroffensive.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "evidenceType": "editorial_summary"
+  },
+  "summary": {
+    "vi": "Mai Thúc Loan là thủ lĩnh chống nhà Đường ở đầu thế kỷ VIII, được sử Việt ghi là Hắc Đế. Chính sử cũ chép sự kiện vào năm 722, trong khi một hướng nghiên cứu hiện đại lập luận cuộc khởi nghĩa có thể bắt đầu từ năm 713 và duy trì quyền tự chủ đến năm 722. Những chi tiết như “đi phu cống vải” phải được tách khỏi dữ kiện chắc chắn vì thuộc lớp truyền thuyết và tranh luận sử học.",
+    "en": "Mai Thuc Loan was an early-eighth-century leader against Tang rule, remembered in Vietnamese histories as the Black Emperor. Older chronicles place the event under 722, while a modern scholarly reconstruction argues that the uprising may have begun in 713 and sustained autonomy until 722. Stories such as the lychee-tribute labor episode must be separated from securely attested facts because they belong to later tradition and historiographical debate.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ]
+  },
+  "background": {
+    "vi": "Dưới nhà Đường, An Nam đô hộ phủ chịu hệ thống thuế, sưu dịch và quản trị của chính quyền đô hộ. Các công trình lịch sử hiện đại xem mâu thuẫn giữa cư dân địa phương với chính sách bóc lột và cai trị là bối cảnh sâu xa của cuộc nổi dậy Mai Thúc Loan, thay vì quy giản nguyên nhân vào một câu chuyện cống vải.",
+    "en": "Under Tang rule, the Protectorate of Annam was subject to taxation, corvée and colonial administration. Modern historical works treat conflict between local communities and this exploitative system as the deeper background to Mai Thuc Loan’s uprising rather than reducing its cause to a single lychee-tribute story.",
+    "sourceIds": [
+      "S2",
+      "S3",
+      "S4"
+    ]
+  },
+  "dustSecret": {
+    "vi": "Điểm cần nhớ khi đọc hồ sơ này: năm 722 là mốc chắc trong chính sử cũ về cuộc đàn áp, nhưng thời điểm khởi nghĩa có tranh luận. Một hướng nghiên cứu của Phan Huy Lê và Lịch sử Việt Nam tập 1 đề xuất năm 713 là mốc bùng nổ. Website luôn hiển thị rõ sự khác biệt này thay vì biến một cách giải thích thành sự thật tuyệt đối.",
+    "en": "A key source issue: 722 is secure in older chronicles as the year of the Tang suppression, but the uprising’s starting date is disputed. One line of modern scholarship, including Phan Huy Le and History of Vietnam, Volume 1, proposes 713 as the outbreak. This site keeps that distinction visible rather than turning one interpretation into unquestioned fact.",
+    "sourceIds": [
+      "S1",
+      "S3",
+      "S4"
+    ],
+    "evidenceType": "source_criticism_and_chronology"
+  },
+  "qaPlaceholder": {
+    "vi": "Ví dụ: Vì sao có tranh luận Mai Thúc Loan khởi nghĩa năm 713 hay 722?",
+    "en": "Example: Why is the start of Mai Thuc Loan’s uprising dated to either 713 or 722?"
+  },
+  "whatifPlaceholder": {
+    "vi": "Ví dụ: Nếu chính quyền Mai Hắc Đế ưu tiên phòng thủ lâu dài ở Hoan Châu thì sao?",
+    "en": "Example: What if Mai Hac De’s government had prioritized long-term defense in Hoan Chau?"
+  },
+  "profileSections": [
+    {
+      "title": "Tên gọi, thân thế và giới hạn chứng cứ",
+      "titleEn": "Name, origins and limits of evidence",
+      "body": "Đại Việt sử ký toàn thư và Việt Nam sử lược đều ghi tên Mai Thúc Loan và danh hiệu Hắc Đế. Việt Nam sử lược chép ông là người huyện Thiên Lộc ở Hoan Châu, vùng nay thuộc Hà Tĩnh; các nghiên cứu sau đối chiếu thêm địa danh Mai Phụ. Năm sinh và nhiều chi tiết gia đình không được các nguồn nền xác nhận chắc chắn, vì vậy website không điền bằng truyền thuyết.",
+      "bodyEn": "The Complete Annals and Viet Nam Su Luoc both record the name Mai Thuc Loan and the title Hac De. Viet Nam Su Luoc associates him with Thien Loc district in Hoan Chau, in today’s Ha Tinh region; later scholarship further examines the place-name Mai Phu. His birth year and many family details are not securely established by the core sources, so the site does not fill those gaps with legend.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "historical_fact_and_limit"
+    },
+    {
+      "title": "Bối cảnh cai trị của nhà Đường",
+      "titleEn": "Context of Tang rule",
+      "body": "Việt Nam sử lược mô tả thời Đường là giai đoạn chính quyền đô hộ tổ chức An Nam đô hộ phủ và áp đặt hệ thống quản trị, thuế khóa, lao dịch. Lịch sử Việt Nam tập 1 và nghiên cứu của Phan Huy Lê xem sự bóc lột, sưu dịch nặng nề và mâu thuẫn với chính quyền đô hộ là nguyên nhân sâu xa của cuộc khởi nghĩa.",
+      "bodyEn": "Viet Nam Su Luoc describes Tang rule as the period in which the Protectorate of Annam was administered through an imposed political, fiscal and corvée system. History of Vietnam, Volume 1, and Phan Huy Le’s study treat exploitation, labor obligations and tensions with the colonial administration as the deeper causes of the uprising.",
+      "sources": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "historical_context"
+    },
+    {
+      "title": "Năm khởi nghĩa: 713 hay 722?",
+      "titleEn": "When did the uprising begin: 713 or 722?",
+      "body": "Đại Việt sử ký toàn thư và Việt Nam sử lược đều chép sự kiện Mai Thúc Loan nổi dậy và bị quân Đường đánh dẹp dưới năm Nhâm Tuất 722. Tuy nhiên, Phan Huy Lê phân tích thêm các nguồn khác và cho rằng cuộc khởi nghĩa có thể bắt đầu từ năm Khai Nguyên thứ nhất, tức 713, còn 722 là năm cuộc phản công lớn của nhà Đường. Lịch sử Việt Nam tập 1 bản hiện đại cũng trình bày khởi nghĩa trong khung 713–722. Đây là điểm còn cần ghi rõ nguồn và cách hiểu.",
+      "bodyEn": "The Complete Annals and Viet Nam Su Luoc place Mai Thuc Loan’s uprising and Tang suppression under 722. Phan Huy Le, however, analyzes additional materials and argues that the uprising may have begun in the first Kaiyuan year, 713, while 722 marks the major Tang counteroffensive. A modern edition of History of Vietnam, Volume 1, likewise presents the uprising within a 713–722 framework. The site therefore labels the chronology by source rather than hiding the disagreement.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "historiographical_dispute"
+    },
+    {
+      "title": "Từ Hoan Châu đến phạm vi rộng hơn",
+      "titleEn": "From Hoan Chau to a wider movement",
+      "body": "Các nguồn nền đều xác nhận Hoan Châu là không gian gắn chặt với Mai Thúc Loan. Toàn thư chép ông “giữ châu”, xưng Hắc Đế và liên kết với Lâm Ấp, Chân Lạp. Nghiên cứu hiện đại của Phan Huy Lê cho rằng nghĩa quân từ Hoan Châu mở rộng ra nhiều châu huyện và tiến công An Nam phủ thành Tống Bình; chi tiết này thuộc kết quả khảo cứu hiện đại, không nên đọc như một câu nguyên văn của Toàn thư.",
+      "bodyEn": "The core sources consistently connect Mai Thuc Loan with Hoan Chau. The Complete Annals says he held the province, proclaimed himself Hac De and allied with Linyi and Chenla. Phan Huy Le’s modern research argues that the movement expanded from Hoan Chau through many districts and attacked the Protectorate’s seat at Tong Binh; this is a modern reconstruction and should not be mistaken for a verbatim statement in the Complete Annals.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "historical_fact_and_modern_reconstruction"
+    },
+    {
+      "title": "Xưng Hắc Đế và Vạn An",
+      "titleEn": "The Hac De title and Van An",
+      "body": "Việc Mai Thúc Loan tự xưng Hắc Đế được cả Toàn thư và Việt Nam sử lược ghi nhận. Về trung tâm chính quyền, nghiên cứu của Phan Huy Lê tổng hợp tư liệu trong nước và cho rằng ông xây thành Vạn An làm quốc đô sau khi giành thắng lợi. Tuy vậy, chính tác giả cũng thừa nhận hiện chưa đủ tư liệu để tái dựng thuyết phục bộ máy chính quyền và chính sách cụ thể trong gần một thập kỷ tự chủ.",
+      "bodyEn": "Mai Thuc Loan’s proclamation as Hac De is recorded by both the Complete Annals and Viet Nam Su Luoc. Regarding the political center, Phan Huy Le’s synthesis of Vietnamese materials argues that Van An was built as a capital after the movement’s success. Yet the same study acknowledges that evidence is insufficient to reconstruct the government’s institutions and policies convincingly for the nearly decade-long autonomous period.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "historical_fact_and_reconstruction_with_limit"
+    },
+    {
+      "title": "Liên kết với lực lượng bên ngoài",
+      "titleEn": "External alliances",
+      "body": "Toàn thư chép Mai Thúc Loan liên kết với Lâm Ấp và Chân Lạp; phần chú giải còn phản ánh các truyền bản nói tới phạm vi liên kết rộng hơn. Việt Nam sử lược cũng ghi việc kết hiếu với Lâm Ấp và Chân Lạp làm ngoại viện. Những con số quân lực cực lớn trong các truyền bản không được website dùng làm dữ kiện định lượng chắc chắn.",
+      "bodyEn": "The Complete Annals records Mai Thuc Loan’s alliances with Linyi and Chenla, while its notes preserve traditions of an even wider network. Viet Nam Su Luoc likewise says he sought external support from Linyi and Chenla. The very large troop figures transmitted in historical texts are not treated by this site as secure quantitative facts.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2"
+      ],
+      "evidenceType": "historical_fact_with_quantitative_caution"
+    },
+    {
+      "title": "“Cống vải”: truyền thuyết hay nguyên nhân trực tiếp?",
+      "titleEn": "Lychee tribute: legend or direct cause?",
+      "body": "Một lớp truyền thuyết phổ biến kể Mai Thúc Loan từng đi phu gánh vải cống rồi từ đó phát động khởi nghĩa. Phan Huy Lê cho rằng không có cơ sở để quy nguyên nhân cuộc khởi nghĩa chỉ hay chủ yếu vào chuyện này; ông xếp câu chuyện vào phạm trù truyền thuyết dân gian phản ánh ký ức về cống nộp và lao dịch. Lịch sử Việt Nam tập 1 bản hiện đại cũng nhấn mạnh nguyên nhân sâu xa là chính sách cai trị và bóc lột của nhà Đường.",
+      "bodyEn": "A popular later tradition says Mai Thuc Loan was forced to transport tribute lychees and then launched the uprising. Phan Huy Le argues that the uprising cannot be explained primarily or solely by this story and treats it as folk tradition reflecting memories of tribute and forced labor. The modern History of Vietnam, Volume 1, likewise stresses Tang exploitation and colonial rule as deeper causes.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "sourceIds": [
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "tradition_and_historiographical_correction"
+    },
+    {
+      "title": "Phản công năm 722, thất bại và di sản",
+      "titleEn": "The 722 counteroffensive, defeat and legacy",
+      "body": "Năm 722, Toàn thư chép nhà Đường sai Dương Tư Húc cùng Đô hộ Nguyên/Quang Sở Khách đánh dẹp và cuộc khởi nghĩa bị đánh tan. Việt Nam sử lược chép Mai Hắc Đế thế yếu, thua chạy rồi mất không lâu sau. Dù cách xác định thời điểm khởi nghĩa còn tranh luận, các nghiên cứu hiện đại nhìn cuộc nổi dậy như một mốc lớn của phong trào chống Bắc thuộc ở đầu thế kỷ VIII.",
+      "bodyEn": "For 722, the Complete Annals records the Tang court sending Yang Sixu together with the Protector Yuan/Guang Chuke to suppress the movement, which was defeated. Viet Nam Su Luoc says Mai Hac De was overpowered, fled and died not long afterward. Although the uprising’s starting date remains debated, modern scholarship treats it as a major landmark in resistance to foreign rule in the early eighth century.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "historical_fact_and_interpretation"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "Trước 713",
+      "vi": "An Nam dưới quyền nhà Đường chịu bộ máy đô hộ, tô thuế và lao dịch; đây là bối cảnh sâu xa của các mâu thuẫn xã hội dẫn tới nhiều cuộc nổi dậy.",
+      "en": "Under Tang rule, Annam was subject to colonial administration, taxes and corvée; this formed the deeper background to repeated local resistance.",
+      "sources": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "historical_context"
+    },
+    {
+      "year": "713?",
+      "vi": "Theo hướng khảo cứu của Phan Huy Lê và cách trình bày trong Lịch sử Việt Nam tập 1 hiện đại, khởi nghĩa Mai Thúc Loan có thể bùng nổ từ năm 713 ở Hoan Châu. Dấu hỏi giữ lại vì chính sử cũ thường chép tập trung ở năm 722.",
+      "en": "In Phan Huy Le’s reconstruction and a modern History of Vietnam, Volume 1, the uprising may have begun in 713 in Hoan Chau. The question mark remains because older chronicles concentrate the event under 722.",
+      "sources": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "chronology_dispute"
+    },
+    {
+      "year": "Sau khi khởi nghĩa lan rộng",
+      "vi": "Nghiên cứu hiện đại cho rằng lực lượng từ Hoan Châu mở rộng ảnh hưởng qua nhiều châu huyện và tiến công An Nam phủ thành Tống Bình.",
+      "en": "Modern scholarship argues that forces from Hoan Chau expanded through multiple districts and attacked the Protectorate seat at Tong Binh.",
+      "sources": [
+        "S4"
+      ],
+      "sourceIds": [
+        "S4"
+      ],
+      "evidenceType": "modern_reconstruction"
+    },
+    {
+      "year": "Giai đoạn giành quyền tự chủ",
+      "vi": "Mai Thúc Loan xưng Hắc Đế. Việc xưng đế được các nguồn sử nền xác nhận; nghiên cứu hiện đại gắn giai đoạn này với việc xây dựng trung tâm Vạn An.",
+      "en": "Mai Thuc Loan proclaimed himself Hac De. The imperial title is attested by the core histories; modern scholarship associates this phase with the political center at Van An.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "historical_fact_and_reconstruction"
+    },
+    {
+      "year": "Trong thời kỳ cầm quyền",
+      "vi": "Mai Hắc Đế được ghi là liên kết với Lâm Ấp và Chân Lạp. Website không dùng những con số quân lực rất lớn trong truyền bản như dữ kiện định lượng chắc chắn.",
+      "en": "Mai Hac De is recorded as allying with Linyi and Chenla. The site does not treat the very large troop figures in transmitted texts as secure quantitative facts.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2"
+      ],
+      "evidenceType": "historical_fact_with_quantitative_caution"
+    },
+    {
+      "year": "713–722?",
+      "vi": "Một hướng nghiên cứu hiện đại cho rằng chính quyền tự chủ tồn tại gần một thập kỷ; tuy nhiên hiện chưa đủ tư liệu để phục dựng chắc chắn toàn bộ bộ máy và chính sách của chính quyền này.",
+      "en": "One modern scholarly interpretation holds that autonomous rule lasted nearly a decade; available evidence is still insufficient to reconstruct the full government and its policies with confidence.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "sourceIds": [
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "modern_interpretation_with_limit"
+    },
+    {
+      "year": "722",
+      "vi": "Nhà Đường mở cuộc phản công do Dương Tư Húc phối hợp với viên đô hộ Quang/Nguyên Sở Khách; Toàn thư chép Mai Thúc Loan bị đánh bại.",
+      "en": "Tang launched a counteroffensive led by Yang Sixu together with the Protector Guang/Yuan Chuke; the Complete Annals records Mai Thuc Loan’s defeat.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "historical_fact"
+    },
+    {
+      "year": "Sau thất bại năm 722",
+      "vi": "Việt Nam sử lược chép Mai Hắc Đế thua chạy và mất không lâu sau. Cuộc khởi nghĩa chấm dứt, nhưng trở thành một mốc nổi bật của lịch sử chống Bắc thuộc.",
+      "en": "Viet Nam Su Luoc says Mai Hac De fled after defeat and died not long afterward. The uprising ended but became a prominent landmark in the history of resistance to foreign rule.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "sourceIds": [
+        "S2",
+        "S3"
+      ],
+      "evidenceType": "historical_fact_and_interpretation"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical_fact",
+      "vi": "Đại Việt sử ký toàn thư ghi Mai Thúc Loan chiếm giữ châu và tự xưng Hắc Đế.",
+      "en": "The Complete Annals records Mai Thuc Loan holding a province and proclaiming himself Hac De.",
+      "sources": [
+        "S1"
+      ],
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "historical_fact",
+      "vi": "Việt Nam sử lược ghi Mai Thúc Loan là người huyện Thiên Lộc ở Hoan Châu, vùng nay thuộc Hà Tĩnh.",
+      "en": "Viet Nam Su Luoc associates Mai Thuc Loan with Thien Loc district in Hoan Chau, in today’s Ha Tinh region.",
+      "sources": [
+        "S2"
+      ],
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "evidence_limit",
+      "vi": "Năm sinh của Mai Thúc Loan chưa được các nguồn nền dùng trong website xác nhận chắc chắn.",
+      "en": "Mai Thuc Loan’s birth year is not securely established by the core sources used on this site.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "historical_context",
+      "vi": "Việt Nam sử lược mô tả nhà Đường tổ chức An Nam đô hộ phủ và cai trị nước ta trong một giai đoạn nhiều áp lực thuế khóa và lao dịch.",
+      "en": "Viet Nam Su Luoc describes Tang administration through the Protectorate of Annam during a period of heavy fiscal and labor burdens.",
+      "sources": [
+        "S2"
+      ],
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "chronology_dispute",
+      "vi": "Chính sử cũ thường chép khởi nghĩa Mai Thúc Loan ở năm 722, trong khi Phan Huy Lê và Lịch sử Việt Nam tập 1 hiện đại đề xuất mốc bắt đầu năm 713.",
+      "en": "Older chronicles commonly place Mai Thuc Loan’s uprising under 722, while Phan Huy Le and a modern History of Vietnam, Volume 1, propose a 713 start.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "F6",
+      "kind": "historical_fact",
+      "vi": "Hoan Châu là địa bàn gắn trực tiếp với cuộc nổi dậy của Mai Thúc Loan trong các nguồn sử Việt.",
+      "en": "Hoan Chau is directly associated with Mai Thuc Loan’s uprising in Vietnamese historical sources.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": "F7",
+      "kind": "modern_reconstruction",
+      "vi": "Phan Huy Lê cho rằng nghĩa quân từ Hoan Châu đã mở rộng và tiến công phủ thành An Nam tại Tống Bình.",
+      "en": "Phan Huy Le argues that the movement expanded from Hoan Chau and attacked the Protectorate seat at Tong Binh.",
+      "sources": [
+        "S4"
+      ],
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "id": "F8",
+      "kind": "historical_fact",
+      "vi": "Mai Thúc Loan xưng Hắc Đế; danh hiệu này được cả Đại Việt sử ký toàn thư và Việt Nam sử lược ghi nhận.",
+      "en": "Mai Thuc Loan proclaimed himself Hac De, a title recorded by both the Complete Annals and Viet Nam Su Luoc.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "F9",
+      "kind": "historical_fact",
+      "vi": "Các nguồn sử nền ghi Mai Hắc Đế liên kết với Lâm Ấp và Chân Lạp.",
+      "en": "The core histories record Mai Hac De forming alliances with Linyi and Chenla.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "F10",
+      "kind": "quantitative_caution",
+      "vi": "Các truyền bản sử có nêu quân số rất lớn, nhưng website không coi những con số đó là dữ kiện định lượng chắc chắn.",
+      "en": "Historical transmissions report very large troop figures, but the site does not treat those numbers as secure quantitative facts.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "F11",
+      "kind": "modern_reconstruction",
+      "vi": "Nghiên cứu của Phan Huy Lê cho rằng thành Vạn An được xây làm trung tâm chính quyền của Mai Hắc Đế.",
+      "en": "Phan Huy Le’s study argues that Van An was built as the political center of Mai Hac De’s government.",
+      "sources": [
+        "S4"
+      ],
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "id": "F12",
+      "kind": "evidence_limit",
+      "vi": "Hiện chưa đủ tư liệu để phục dựng chắc chắn toàn bộ bộ máy cai trị và chính sách cụ thể của chính quyền Mai Hắc Đế.",
+      "en": "Available evidence is insufficient to reconstruct the complete administration and specific policies of Mai Hac De’s government with confidence.",
+      "sources": [
+        "S4"
+      ],
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "id": "F13",
+      "kind": "tradition",
+      "vi": "Chuyện “cống vải” kể Mai Thúc Loan từng đi phu gánh vải cống là một lớp truyền thuyết dân gian; không nên dùng nó như nguyên nhân lịch sử đã được chứng minh.",
+      "en": "The story of Mai Thuc Loan carrying tribute lychees is a layer of folk tradition and should not be treated as a proven direct historical cause.",
+      "sources": [
+        "S4"
+      ],
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "id": "F14",
+      "kind": "historical_interpretation",
+      "vi": "Lịch sử Việt Nam tập 1 và nghiên cứu của Phan Huy Lê nhấn mạnh chính sách bóc lột, sưu dịch và mâu thuẫn với chính quyền đô hộ là nguyên nhân sâu xa của cuộc khởi nghĩa.",
+      "en": "History of Vietnam, Volume 1, and Phan Huy Le’s study emphasize exploitation, corvée and conflict with colonial rule as deeper causes of the uprising.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "F15",
+      "kind": "historical_fact",
+      "vi": "Năm 722, Toàn thư chép nhà Đường sai Dương Tư Húc và viên đô hộ Nguyên/Quang Sở Khách đánh dẹp cuộc nổi dậy.",
+      "en": "For 722, the Complete Annals records the Tang court sending Yang Sixu and the Protector Yuan/Guang Chuke to suppress the uprising.",
+      "sources": [
+        "S1"
+      ],
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F16",
+      "kind": "historical_fact",
+      "vi": "Việt Nam sử lược chép Mai Hắc Đế thua chạy và mất không lâu sau cuộc đàn áp năm 722.",
+      "en": "Viet Nam Su Luoc says Mai Hac De fled after defeat and died not long after the 722 suppression.",
+      "sources": [
+        "S2"
+      ],
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Đại Việt sử ký toàn thư – Tập II, Cuốn thứ năm, đời thuộc Tùy và Đường",
+      "titleEn": "Complete Annals of Dai Viet – Volume II, Book V, Sui–Tang period",
+      "org": "Đại Việt sử ký toàn thư; bản văn điện tử trên Wikisource",
+      "orgEn": "Complete Annals of Dai Viet; electronic text on Wikisource",
+      "type": "Chính sử; nguồn nền cho ghi chép năm 722, danh hiệu Hắc Đế và cuộc đàn áp",
+      "typeEn": "Official chronicle used for the 722 entry, the Hac De title and the Tang suppression",
+      "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_II/Cu%E1%BB%91n_th%E1%BB%A9_n%C4%83m/%C4%90%E1%BB%9Di_thu%E1%BB%99c_T%C3%B9y_v%C3%A0_%C4%90%C6%B0%E1%BB%9Dng"
+    },
+    {
+      "id": "S2",
+      "title": "Việt Nam sử lược – Quyển I, Phần II, Chương V: Bắc thuộc lần thứ ba",
+      "titleEn": "Viet Nam Su Luoc – Book I, Part II, Chapter V: Third period of Chinese domination",
+      "org": "Trần Trọng Kim; bản văn điện tử trên Wikisource",
+      "orgEn": "Tran Trong Kim; electronic text on Wikisource",
+      "type": "Công trình sử học tổng hợp; đối chiếu thân thế, Hoan Châu, Hắc Đế và diễn biến năm 722",
+      "typeEn": "Historical synthesis used to cross-check origins, Hoan Chau, the Hac De title and the 722 events",
+      "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_I/Ph%E1%BA%A7n_II/Ch%C6%B0%C6%A1ng_V"
+    },
+    {
+      "id": "S3",
+      "title": "Lịch sử Việt Nam – Tập 1: Từ khởi thủy đến thế kỷ X",
+      "titleEn": "History of Vietnam – Volume 1: From the beginnings to the 10th century",
+      "org": "Viện Sử học • Nhà xuất bản Khoa học xã hội",
+      "orgEn": "Institute of History • Social Sciences Publishing House",
+      "type": "Công trình thuộc bộ Lịch sử Việt Nam 15 tập; dùng cho bối cảnh, niên đại 713–722 và đánh giá sử học hiện đại",
+      "typeEn": "Volume from the 15-volume History of Vietnam series, used for context, the 713–722 chronology and modern historical assessment",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf"
+    },
+    {
+      "id": "S4",
+      "title": "Khảo cứu lại cuộc khởi nghĩa của Mai Thúc Loan – Phan Huy Lê",
+      "titleEn": "Re-examining the uprising of Mai Thuc Loan – Phan Huy Le",
+      "org": "Nghiên Cứu Lịch Sử",
+      "orgEn": "Nghien Cuu Lich Su",
+      "type": "Bài khảo cứu dùng để trình bày tranh luận 713/722, Vạn An, quy mô phong trào và vấn đề “cống vải”",
+      "typeEn": "Research article used for the 713/722 debate, Van An, the movement’s scope and the lychee-tribute issue",
+      "url": "https://nghiencuulichsu.com/2012/09/29/khao-cuu-lai-cuoc-khoi-nghia-cua-mai-thuc-loan-phan-huy-le/"
+    },
+    {
+      "id": "S5",
+      "title": "Mai Hắc Đế – hồ sơ tổng hợp nhân vật",
+      "titleEn": "Mai Hac De – compiled biographical profile",
+      "org": "Người Kể Sử",
+      "orgEn": "Nguoi Ke Su",
+      "type": "Nguồn kể sử bổ trợ; không dùng làm căn cứ duy nhất cho các điểm tranh luận",
+      "typeEn": "Supplementary popular-history source; not used alone for disputed claims",
+      "url": "https://nguoikesu.com/nhan-vat/mai-hac-de"
+    }
+  ],
+  "qaSuggestions": {
+    "vi": [
+      "Vì sao có tranh luận năm 713 và 722?",
+      "Sử liệu nào xác nhận Mai Thúc Loan xưng Hắc Đế?",
+      "Câu chuyện cống vải nên được hiểu như thế nào?",
+      "Vạn An có vai trò gì và mức độ chắc chắn của thông tin này ra sao?"
+    ],
+    "en": [
+      "Why is there a debate between 713 and 722?",
+      "Which sources attest Mai Thuc Loan’s Hac De title?",
+      "How should the lychee-tribute story be understood?",
+      "What role is assigned to Van An, and how certain is that claim?"
+    ]
+  },
+  "whatifSuggestions": {
+    "vi": [
+      "Nếu chính quyền Mai Hắc Đế ưu tiên củng cố Hoan Châu trước khi mở rộng ra bắc thì sao?",
+      "Nếu liên minh bên ngoài không duy trì được khi nhà Đường phản công thì sao?",
+      "Nếu năm 722 lực lượng phòng thủ phát hiện sớm cuộc tiến quân bất ngờ của Dương Tư Húc thì sao?"
+    ],
+    "en": [
+      "What if Mai Hac De had consolidated Hoan Chau before expanding north?",
+      "What if external alliances had collapsed before the Tang counteroffensive?",
+      "What if the defenders had detected Yang Sixu’s surprise advance earlier in 722?"
+    ]
+  },
+  "roleplay": {
+    "maxTurns": 6,
+    "learnerRole": {
+      "vi": "Bạn nhập vai Mai Thúc Loan trong giai đoạn đầu của cuộc khởi nghĩa ở Hoan Châu.",
+      "en": "You play Mai Thuc Loan during the early phase of the uprising in Hoan Chau."
+    },
+    "npcRole": {
+      "vi": "AI nhập vai một cố vấn mô phỏng của nghĩa quân Hoan Châu, chỉ trình bày phương án và hệ quả để Mai Thúc Loan quyết định.",
+      "en": "The AI plays a simulated adviser to the Hoan Chau rebels, presenting options and consequences for Mai Thuc Loan to decide."
+    },
+    "addressRule": {
+      "vi": "Nói ở ngôi thứ nhất với tư cách cố vấn; gọi người học là “Mai Thúc Loan” hoặc “chủ tướng”. Không bao giờ tự nhận mình là Mai Thúc Loan/Mai Hắc Đế, không viết thay quyết định của người học và không biến hệ quả mô phỏng thành sự kiện lịch sử thật.",
+      "en": "Speak in the first person as the adviser; address the learner as “Mai Thuc Loan” or “commander”. Never claim to be Mai Thuc Loan/Mai Hac De, never write the learner’s decision for them, and never present simulated consequences as real history."
+    },
+    "identityGuard": {
+      "fallbackNpcDialogue": {
+        "vi": "Mai Thúc Loan, xin cân nhắc ba phương án dưới đây; các hệ quả sau lựa chọn chỉ là mô phỏng giáo dục, không phải sự kiện lịch sử đã xảy ra.",
+        "en": "Mai Thuc Loan, consider the three options below; all consequences after your choice are educational simulation, not events that actually occurred."
+      },
+      "forbiddenNpcPhrases": {
+        "vi": [
+          "Tôi là Mai Thúc Loan",
+          "Ta là Mai Thúc Loan",
+          "Tôi là Mai Hắc Đế",
+          "Ta là Mai Hắc Đế"
+        ],
+        "en": [
+          "I am Mai Thuc Loan",
+          "I am Mai Hac De"
+        ]
+      }
+    },
+    "setting": {
+      "vi": "Bối cảnh mô phỏng đặt vào giai đoạn đầu cuộc nổi dậy ở Hoan Châu. Dữ kiện có thật: Mai Thúc Loan gắn với Hoan Châu, xưng Hắc Đế và về sau đối đầu với cuộc đàn áp của nhà Đường. Niên đại bắt đầu 713 là cách phục dựng của một hướng nghiên cứu hiện đại, trong khi chính sử cũ tập trung vào mốc 722.",
+      "en": "The simulation is set in the early phase of the Hoan Chau uprising. Historical background: Mai Thuc Loan is associated with Hoan Chau, proclaimed himself Hac De and later faced Tang suppression. A 713 start is a modern scholarly reconstruction, while older chronicles concentrate on 722.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "historical_background_with_chronology_dispute"
+    },
+    "opening": {
+      "vi": "Mai Thúc Loan cần lựa chọn cách mở rộng lực lượng, duy trì hậu cần và xây dựng liên kết mà không để nghĩa quân phân tán. Mọi diễn biến phát sinh sau lựa chọn của người học là mô phỏng.",
+      "en": "Mai Thuc Loan must decide how to expand the movement, maintain logistics and build alliances without allowing the rebels to fragment. Every development generated after the learner’s choice is simulation.",
+      "sourceIds": [],
+      "contextSourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "evidenceType": "simulation_based_on_historical_background"
+    },
+    "evaluationFactors": {
+      "vi": [
+        "quân sự",
+        "ngoại giao/liên minh",
+        "lòng dân",
+        "hậu cần",
+        "chính trị/chính danh",
+        "quản trị"
+      ],
+      "en": [
+        "military position",
+        "diplomacy and alliances",
+        "public support",
+        "logistics",
+        "politics and legitimacy",
+        "governance"
+      ]
+    },
+    "initialEvaluation": {
+      "military": 3,
+      "diplomacy": 2,
+      "publicSupport": 3,
+      "logistics": 2,
+      "politics": 2,
+      "governance": 2
+    },
+    "rules": {
+      "vi": "Mỗi lượt chưa kết thúc phải có đúng 3 lựa chọn khác nhau về ý. Nguồn chỉ gắn vào bối cảnh thật; hệ quả của lựa chọn là mô phỏng. Không bịa quân số, xác suất thắng, tỷ lệ thương vong hoặc con số dự báo. Mỗi chỉ số từ lượt 2 chỉ được thay đổi tối đa một mức so với lượt trước.",
+      "en": "Every unfinished turn must contain exactly three meaningfully distinct choices. Sources support only real historical background; consequences of choices are simulation. Do not invent troop counts, success probabilities, casualty rates or predictive figures. From turn 2 onward, each rating may move by at most one level from the previous turn."
+    }
+  }
+}
